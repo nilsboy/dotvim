@@ -436,8 +436,8 @@ snippet org "org" w
 organisation
 endsnippet
 
-snippet initAgents "" w
-# AGENTS.md
+snippet initConventions "" w
+# Conventions.md
 
 ## Rules
 
@@ -450,6 +450,7 @@ snippet initAgents "" w
   - write the file before execution
   - write it again after execution adding the exit code
 - Put your notes/documentation into NOTES.md
+- Don't write anything down in plan mode
 - Keep README.md current
 - Use SemVer versioning and start at 1.0.0 and update on every build
 - Add or update tests
@@ -466,11 +467,13 @@ snippet initAgents "" w
 - wrap at 80 characters
 endsnippet
 
-snippet initAgentsOld "" w
+snippet initAgents "" w
 # AGENTS.md
 
 ## Rules
 
+- Commit as user: $1
+- License: ${2:MIT}
 - Don't touch this file
 - Wrap markdown files at 80 characters
 - Write your thoughts into agent-log.md
@@ -494,4 +497,52 @@ snippet initAgentsOld "" w
 ## Code Style
 
 - Use descriptive names; avoid unnecessary comments.
+endsnippet
+
+snippet initAgentsNew "" w
+# Agent Instructions
+
+## Project Overview
+
+$0
+
+## Technology Stack
+
+-
+
+## Requirements
+
+## Mappings
+
+## UI
+
+## Source of Truth
+
+- Coding standards: ./CONVENTIONS.md
+
+## Development Rules
+
+- Follow existing architectural patterns.
+- Prefer simple, maintainable solutions.
+- Do not introduce unnecessary dependencies.
+- Do not hardcode secrets.
+- Do not modify unrelated functionality.
+- Ask before making breaking architectural changes.
+
+## Workflow
+
+1. Read relevant documentation.
+2. Inspect existing implementation.
+3. Plan the changes.
+4. Implement the solution.
+5. Run tests and linting.
+6. Update relevant documentation.
+
+## Definition of Done
+
+- All relevant tests pass.
+- No new linting errors.
+- Security requirements are satisfied.
+- Documentation is updated.
+- Acceptance criteria are fulfilled.
 endsnippet

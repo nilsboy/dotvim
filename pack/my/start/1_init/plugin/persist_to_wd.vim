@@ -16,4 +16,4 @@ if ! isdirectory('.git')
 endif
 let &shadafile = getcwd() .. '/.git/vim.shada'
 
-set shada='100,%
+set shada='100

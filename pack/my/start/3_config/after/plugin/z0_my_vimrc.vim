@@ -7,6 +7,8 @@ endif
 set history=1000
 set nostartofline
 
+set chistory=100
+
 let &tabstop = 2
 let &softtabstop = &tabstop
 let &shiftwidth = &tabstop

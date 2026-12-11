@@ -57,6 +57,9 @@ function! nb#buffer#close() abort
     " Netrw leaves its buffers in a weired state
     silent! bwipeout!
     return
+  elseif &filetype == 'fern' 
+    silent! bwipeout!
+    return
   endif
 
   let wasQfOpen = MyHelpersQuickfixIsOpen()
